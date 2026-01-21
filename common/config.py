@@ -1,0 +1,18 @@
+MUNICIPIOS = {
+    "Coyoacán": (19.3467, -99.1617),
+    "Iztapalapa": (19.3578, -99.0721),
+    "Benito Juárez": (19.3756, -99.1631),
+    "Álvaro Obregón": (19.3587, -99.2033),
+    "Miguel Hidalgo": (19.4344, -99.2000),
+    "Cuauhtémoc": (19.4451, -99.1411),
+    "Tlalpan": (19.2833, -99.1667),
+    "Xochimilco": (19.2575, -99.1036),
+    "Venustiano Carranza": (19.4316, -99.0967),
+    "Gustavo A. Madero": (19.4900, -99.1189),
+    "Azcapotzalco": (19.4889, -99.1858),
+    "Milpa Alta": (19.1919, -99.0294),
+    "Magdalena Contreras": (19.3106, -99.2117),
+    "Cuajimalpa": (19.3592, -99.2960),
+    "Tláhuac": (19.2861, -99.0011),
+    "LosReyes": (19.3500, -98.9667),
+}
